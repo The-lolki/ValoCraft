@@ -12,4 +12,8 @@ Jeu de tir tactique dans Minecraft. Version 1.0.0, pour Windows.
 
 Pour entrer sur le serveur, donne ton pseudo Minecraft à la personne qui t'a invité.
 
+## Héberger ton propre serveur
+
+Tout est expliqué ici : **[HEBERGER.md](HEBERGER.md)**.
+
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
