@@ -20,30 +20,29 @@ Ne mets pas `tacfps-jeu` ni `TacFPS-Installation.exe` sur le serveur : ils sont 
 
 **Le serveur a déjà un monde ?** TacFPS n'y touche pas et reste éteint. Écris `tacfps installer` dans la console, puis redémarre : il crée son propre monde à côté, et l'ancien reste dans son dossier.
 
+## Ouvrir ton serveur à tout le monde
+
+Une seule commande, à écrire une seule fois dans la console :
+
+```
+tacfps publier oui
+```
+
+Ton serveur devient public et entre dans la liste. **Personne n'a besoin de ton IP** : les joueurs le voient dans **Jouer**, puis **Serveurs**, le matchmaking peut les y envoyer, et leurs amis peuvent les y rejoindre en un clic.
+
+Quelques secondes après, `tacfps status` dit si c'est fait, ou ce qui bloque. Le serveur s'en souvient après un redémarrage.
+
+La liste est tenue par le serveur principal de TacFPS : elle marche quand il est allumé. S'il est éteint, un joueur peut encore entrer avec ton adresse, dans **Jouer**, puis **Autre serveur**.
+
 ## Choisir qui peut entrer
 
-Au départ, le serveur est **privé**. À écrire une seule fois dans la console, le serveur s'en souvient :
-
-| Commande | Qui entre |
+| Commande | Effet |
 | --- | --- |
-| `tacfps acces public` | Tout joueur qui a un vrai compte Minecraft, sauf les bannis |
+| `tacfps publier oui` | Public, et visible dans la liste |
+| `tacfps publier non` | Sort de la liste, mais reste ouvert à ceux qui ont l'adresse |
 | `tacfps acces prive` | Seulement les joueurs ajoutés avec `whitelist add Pseudo` |
 
 N'utilise pas `whitelist off` : TacFPS remet son propre réglage à chaque démarrage.
-
-## Faire venir des joueurs
-
-**Avec ton adresse.** Donne l'adresse du serveur, par exemple `1.2.3.4:25565`. Dans TacFPS, le joueur ouvre **Jouer**, puis **Autre serveur**, et la colle. Si le bouton s'appelle **Serveurs**, il l'ouvre et choisit **Par adresse**.
-
-**Avec la liste des serveurs.** Tout le monde peut alors te trouver, et le matchmaking peut t'envoyer des joueurs :
-
-1. `tacfps acces public`
-2. `tacfps publier oui`
-3. Quelques secondes après, `tacfps status` dit si c'est fait, ou ce qui bloque.
-
-La liste est tenue par le serveur principal de TacFPS. Elle marche seulement quand ce serveur est allumé et que sa liste est ouverte. Sinon, utilise l'adresse.
-
-Pour sortir de la liste : `tacfps publier non`.
 
 ## Régler le serveur
 
@@ -73,8 +72,8 @@ Dans `config/tacfps-serveur-prive.json`. Redémarre après un changement.
 | --- | --- |
 | Le serveur ne démarre pas | Vérifie Java 21, Fabric 1.21.1 et la présence de Fabric API |
 | Il parle de deux mods en conflit | Supprime l'ancien `tacfps-fabric-1.0.0.jar` |
-| `tacfps acces` est une commande inconnue | TacFPS est éteint, sans doute à cause d'un monde déjà là : `tacfps installer`, puis redémarre |
-| Un joueur est refusé pour la liste blanche | `whitelist add Pseudo`, ou `tacfps acces public` |
+| `tacfps publier` est une commande inconnue | TacFPS est éteint, sans doute à cause d'un monde déjà là : `tacfps installer`, puis redémarre |
+| Un joueur est refusé pour la liste blanche | `whitelist add Pseudo`, ou `tacfps publier oui` |
 | « version du mod incompatible » | Le joueur et le serveur doivent avoir une version compatible : mettez tous les deux la dernière |
 
 ## Sécurité
