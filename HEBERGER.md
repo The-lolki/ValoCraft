@@ -6,7 +6,7 @@ Ce guide est pour ceux qui veulent ouvrir **leur propre serveur**. Pour seulemen
 
 - Un hébergeur qui accepte **Minecraft 1.21.1 avec Fabric**, **Java 21** et l'envoi de tes propres fichiers `.jar`. Aternos ne convient pas.
 - Une **console** pour écrire des commandes.
-- `tacfps-serveur-1.0.0.jar`, à demander à la personne qui t'a invité.
+- [`tacfps-serveur-1.0.0.jar`](tacfps-serveur-1.0.0.jar) : clique dessus, puis sur le bouton de téléchargement à droite (**Download raw file**).
 - **Fabric API** pour Minecraft 1.21.1, sur [Modrinth](https://modrinth.com/mod/fabric-api/versions?g=1.21.1).
 
 Ne mets pas `tacfps-jeu` ni `TacFPS-Installation.exe` sur le serveur : ils sont pour les joueurs.
