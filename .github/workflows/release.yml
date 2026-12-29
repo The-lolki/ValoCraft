@@ -1,0 +1,50 @@
+# À chaque nouvelle version envoyée ici, range les fichiers dans l'onglet « Releases » de GitHub.
+# Ne lit que ce dépôt public. Le mot de passe temporaire est donné par GitHub, pour ce travail seulement.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [tacfps.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Prendre les fichiers
+        run: |
+          git init -q .
+          git fetch -q --depth 1 "https://github.com/$GH_REPO" "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Vérifier les empreintes, puis publier
+        run: |
+          set -euo pipefail
+          jq -r '[.launcher, .linux.launcher, .server, .game.mods[0]] | .[] | select(. != null) | "\(.sha256)  \(.url | split("/") | last)"' tacfps.json > empreintes
+          sha256sum -c empreintes
+          mapfile -t fichiers < <(cut -c67- empreintes)
+          version="$(jq -r .launcher.version tacfps.json)"
+          {
+            jq -r '.news[0].fr[] | "- \(.)"' tacfps.json
+            echo
+            echo "**Windows** : télécharge \`VALOCRAFT-Installation.exe\` et ouvre-le."
+            echo
+            echo "**Linux** : colle ceci dans le Terminal."
+            echo
+            echo '```'
+            echo "curl -fsSL https://github.com/$GH_REPO/raw/main/install.sh | bash"
+            echo '```'
+            echo
+            echo "Les fichiers \`.jar\` servent seulement à jouer avec un autre launcher (\`tacfps-jeu\`) ou à héberger un serveur (\`tacfps-serveur\`)."
+          } > notes.md
+          if gh release view "v$version" >/dev/null 2>&1; then
+            gh release upload "v$version" "${fichiers[@]}" --clobber
+            gh release edit "v$version" --notes-file notes.md --latest
+          else
+            gh release create "v$version" "${fichiers[@]}" --target "$GITHUB_SHA" --title "VALOCRAFT $version" --notes-file notes.md --latest
+          fi

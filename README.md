@@ -1,14 +1,19 @@
 # VALOCRAFT
 
-Jeu de tir tactique dans Minecraft. Version 1.3.0, pour Windows, et pour Linux en version d’essai.
+Jeu de tir tactique dans Minecraft. Jeu 1.3.0, launcher 1.3.1, pour Windows, et pour Linux en version d’essai.
+
+Tous les fichiers sont aussi dans les **[Releases](https://github.com/The-lolki/ValoCraft/releases/latest)**.
 
 ## Installer sous Windows
 
-1. Avoir **Minecraft: Java Edition**, installer **Minecraft Launcher** depuis le Microsoft Store et s'y connecter une fois.
-2. **Fermer** Minecraft Launcher.
-3. Télécharger **[VALOCRAFT-Installation.exe](https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-Installation.exe)**.
-4. Ouvrir le fichier. Si Windows affiche un avertissement : **Informations complémentaires**, puis **Exécuter quand même**.
-5. Ouvrir **VALOCRAFT**, cliquer sur **JOUER**, puis sur **Jouer** dans Minecraft Launcher, avec le profil **VALOCRAFT**.
+Il faut un compte Microsoft qui possède **Minecraft: Java Edition**.
+
+1. Télécharger **[VALOCRAFT-Installation.exe](https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-Installation.exe)**.
+2. Ouvrir le fichier. Si Windows affiche un avertissement : **Informations complémentaires**, puis **Exécuter quand même**.
+3. Ouvrir **VALOCRAFT**, cliquer sur **Installer**, puis sur **JOUER**.
+4. La première fois, une fenêtre de Prism Launcher s'ouvre : **Ajouter un compte Microsoft** (*Add Microsoft account*), se connecter, puis **Terminer** (*Finish*). Minecraft se télécharge (environ 1 Go) et le jeu démarre.
+
+Ensuite, **JOUER** lance le jeu directement. Si ça bloque : paramètres de VALOCRAFT, **Passer par le launcher Minecraft**.
 
 Pour entrer sur le serveur, donne ton pseudo Minecraft à la personne qui t'a invité.
 
@@ -25,8 +30,8 @@ curl -fsSL https://github.com/The-lolki/ValoCraft/raw/main/install.sh | bash
 ```
 
 2. Répondre aux questions s’il y en a : le script montre ce qui manque et demande avant de l’installer.
-3. Ouvrir une fois **Minecraft Launcher** dans le menu des applications, s’y connecter, puis le fermer.
-4. Ouvrir **VALOCRAFT** dans le menu des applications, cliquer sur **JOUER**, puis sur **Jouer** dans Minecraft Launcher, avec le profil **VALOCRAFT**.
+3. Ouvrir **VALOCRAFT** dans le menu des applications, cliquer sur **Installer**, puis sur **JOUER**.
+4. La première fois, se connecter avec son compte Microsoft dans la fenêtre de Prism Launcher, comme sous Windows.
 
 Les mises à jour se font ensuite dans le launcher, comme sous Windows.
 
@@ -38,6 +43,11 @@ Si `curl` manque : `sudo apt install curl` (Ubuntu, Mint, Debian, Pop!_OS) ou `s
 ## Avec Modrinth ou un autre launcher
 
 Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.3.0.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.3.0.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
+
+## Quoi de neuf dans le launcher 1.3.1
+
+- Le jeu se lance directement depuis VALOCRAFT : plus besoin d'ouvrir le launcher de Minecraft. C'est [Prism Launcher](https://prismlauncher.org), un projet libre et indépendant de VALOCRAFT, qui connecte le compte et démarre Minecraft en arrière-plan.
+- Le jeu lui-même ne change pas : il reste en 1.3.0.
 
 ## Quoi de neuf dans la 1.3.0
 

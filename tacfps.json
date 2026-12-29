@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "number": 1798564895,
+  "number": 1798571728,
   "date": "2026-12-29",
   "launcher": {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "url": "https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-Installation.exe",
-    "sha256": "f9186f722a55e417b70a4d073dd19450cefb232b4c8ff8c2be16a87bab5c4f94",
-    "size": 72770238
+    "sha256": "7c041642c94d0f01a4467100e3957d2043f1e26c475aab08169d205a7e7b6455",
+    "size": 72859485
   },
   "game": {
     "version": "1.3.0",
@@ -102,10 +102,10 @@
   },
   "linux": {
     "launcher": {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "url": "https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-x86_64.AppImage",
-      "sha256": "62fe186de123dfcd7f455473911f489605015b6aca46173875320407371c0780",
-      "size": 86129144
+      "sha256": "2477fc70acafc697068cb4ac506cb9be5f4bc20800ddffff192634bc2d4e6260",
+      "size": 86153720
     },
     "java": {
       "url": "https://piston-meta.mojang.com/v1/packages/475a63d02155bf8b4906be25519e16af6fc66775/manifest.json",
@@ -114,6 +114,18 @@
     }
   },
   "news": [
+    {
+      "version": "1.3.1",
+      "date": "2026-12-29",
+      "fr": [
+        "Le jeu se lance directement d'ici : plus besoin d'ouvrir le launcher de Minecraft",
+        "La première fois, connecte-toi avec ton compte Microsoft dans la fenêtre de Prism Launcher"
+      ],
+      "en": [
+        "The game now starts right from here: no need to open the Minecraft launcher",
+        "The first time, sign in with your Microsoft account in the Prism Launcher window"
+      ]
+    },
     {
       "version": "1.3.0",
       "date": "2026-12-29",

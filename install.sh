@@ -238,36 +238,6 @@ FIN
     if command -v gtk-update-icon-cache >/dev/null; then gtk-update-icon-cache -qtf "$DONNEES/icons/hicolor" 2>/dev/null || true; fi
 }
 
-# VALOCRAFT s'ouvre avec le launcher de Minecraft. S'il manque, on propose celui de Mojang, pris chez Mojang.
-minecraft() {
-    if command -v minecraft-launcher >/dev/null || [ -x /opt/minecraft-launcher/minecraft-launcher ] || [ -x "$BASE/minecraft-launcher/minecraft-launcher" ]; then return; fi
-    etape "Il manque le launcher officiel de Minecraft" "The official Minecraft launcher is missing"
-    t "  VALOCRAFT en a besoin pour se lancer, avec un compte qui possède Minecraft: Java Edition." "  VALOCRAFT needs it to start, with an account that owns Minecraft: Java Edition."
-    if demande "Le télécharger chez Mojang, pour ton compte seulement ?" "Download it from Mojang, for your account only?"; then
-        if prends -sS -o "$TMP/minecraft.tar.gz" https://launcher.mojang.com/download/Minecraft.tar.gz && tar -xzf "$TMP/minecraft.tar.gz" -C "$TMP" && [ -x "$TMP/minecraft-launcher/minecraft-launcher" ]; then
-            mv -- "$TMP/minecraft-launcher" "$BASE/minecraft-launcher"
-            # Sans raccourci, le joueur ne pourrait pas l'ouvrir pour s'y connecter.
-            cat > "$DONNEES/applications/$APPLI.minecraft.desktop" <<FIN
-[Desktop Entry]
-Type=Application
-Name=Minecraft Launcher
-Exec="$BASE/minecraft-launcher/minecraft-launcher"
-Icon=applications-games
-Terminal=false
-Categories=Game;
-FIN
-            t "  Ouvre une fois « Minecraft Launcher » dans ton menu, connecte-toi, puis ferme-le." "  Open \"Minecraft Launcher\" once from your menu, sign in, then close it."
-            if ! PATH="$PATH:/sbin:/usr/sbin" ldconfig -p 2>/dev/null | grep -q 'libnss3\.so'; then
-                t "  Il lui manque une bibliothèque de ton système (libnss3) :" "  It needs a library your system does not have (libnss3):"
-                complete || true
-            fi
-            return
-        fi
-        t "  Le téléchargement a échoué." "  The download failed."
-    fi
-    t "  Tu peux l'installer toi-même : https://www.minecraft.net/download" "  You can install it yourself: https://www.minecraft.net/download"
-}
-
 main() {
     local apres="" n=0 retrait
     OUI=0; FICHIER=""; VERSION=""
@@ -296,9 +266,9 @@ main() {
     commandes
     raccourci
     if [ -n "$apres" ]; then return; fi
-    minecraft
     [ "$("$BIN/valocraft" --version 2>/dev/null)" = "VALOCRAFT $VERSION" ] || stop "L'installation est posée, mais VALOCRAFT ne répond pas." "The installation is in place, but VALOCRAFT does not answer."
     etape "VALOCRAFT $VERSION est installé." "VALOCRAFT $VERSION is installed."
+    t "  Il faut un compte Microsoft qui possède Minecraft: Java Edition : il est demandé au premier lancement." "  You need a Microsoft account that owns Minecraft: Java Edition: you sign in on first launch."
     t "  Tu le trouveras dans ton menu d'applications, sous le nom VALOCRAFT." "  You will find it in your applications menu, under the name VALOCRAFT."
     case ":$PATH:" in *":$BIN:"*) retrait=valocraft-uninstall ;; *) retrait="~/.local/bin/valocraft-uninstall" ;; esac
     t "  Pour le retirer un jour : $retrait" "  To remove it one day: $retrait"
