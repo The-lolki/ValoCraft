@@ -1,8 +1,8 @@
 # VALOCRAFT
 
-Jeu de tir tactique dans Minecraft. Version 1.3.0, pour Windows.
+Jeu de tir tactique dans Minecraft. Version 1.3.0, pour Windows, et pour Linux en version d’essai.
 
-## Installer
+## Installer sous Windows
 
 1. Avoir **Minecraft: Java Edition**, installer **Minecraft Launcher** depuis le Microsoft Store et s'y connecter une fois.
 2. **Fermer** Minecraft Launcher.
@@ -13,6 +13,27 @@ Jeu de tir tactique dans Minecraft. Version 1.3.0, pour Windows.
 Pour entrer sur le serveur, donne ton pseudo Minecraft à la personne qui t'a invité.
 
 **Tu avais déjà la version 1.0.0 ?** Installe celle-ci de la même façon : elle remplace l'ancien launcher et garde tes réglages.
+
+## Installer sous Linux (version d’essai)
+
+Essayé sur Ubuntu 22.04. Prévu aussi pour les versions plus récentes, Linux Mint 21, Debian 12, Pop!_OS 22.04 et Fedora, mais pas encore essayé dessus. Il faut un processeur Intel ou AMD 64 bits et un compte qui possède **Minecraft: Java Edition**.
+
+1. Ouvrir le **Terminal**, coller cette ligne, puis appuyer sur Entrée :
+
+```
+curl -fsSL https://github.com/The-lolki/ValoCraft/raw/main/install.sh | bash
+```
+
+2. Répondre aux questions s’il y en a : le script montre ce qui manque et demande avant de l’installer.
+3. Ouvrir une fois **Minecraft Launcher** dans le menu des applications, s’y connecter, puis le fermer.
+4. Ouvrir **VALOCRAFT** dans le menu des applications, cliquer sur **JOUER**, puis sur **Jouer** dans Minecraft Launcher, avec le profil **VALOCRAFT**.
+
+Les mises à jour se font ensuite dans le launcher, comme sous Windows.
+
+- Revenir à la version d’avant du launcher : `~/.local/bin/valocraft-precedent`
+- Désinstaller, en gardant tes réglages : `~/.local/bin/valocraft-uninstall`
+
+Si `curl` manque : `sudo apt install curl` (Ubuntu, Mint, Debian, Pop!_OS) ou `sudo dnf install curl` (Fedora).
 
 ## Avec Modrinth ou un autre launcher
 

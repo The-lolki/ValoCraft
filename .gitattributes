@@ -3,3 +3,5 @@ tacfps.json -text
 *.sig -text
 *.jar binary
 *.exe binary
+*.AppImage binary
+install.sh -text
