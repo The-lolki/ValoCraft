@@ -1,6 +1,6 @@
 # VALOCRAFT
 
-Jeu de tir tactique dans Minecraft. Version 1.1.0, pour Windows.
+Jeu de tir tactique dans Minecraft. Version 1.1.1, pour Windows.
 
 ## Installer
 
@@ -16,9 +16,13 @@ Pour entrer sur le serveur, donne ton pseudo Minecraft à la personne qui t'a in
 
 ## Avec Modrinth ou un autre launcher
 
-Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.1.0.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.1.0.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
+Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.1.1.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.1.1.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
 
-## Quoi de neuf dans la 1.1.0
+## Quoi de neuf dans la 1.1.1
+
+- Les serveurs prennent les nouvelles versions tout seuls. Rien ne change en jeu.
+
+## Dans la 1.1.0
 
 - Nouveau menu, nouvel Arsenal sur une page, nouveaux noms pour toutes les armes.
 - Compétences des agents refaites, avec un aperçu avant de poser.
@@ -26,7 +30,7 @@ Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.1.0.ja
 - Pause et salon simplifiés, choix d'agent automatique.
 - Nouveau launcher : il prévient quand une nouvelle version sort et l'installe en un clic.
 
-La 1.1.0 ne joue qu'avec la 1.1.0 : le jeu et le serveur se mettent à jour ensemble.
+La 1.1.1 et la 1.1.0 jouent ensemble. La 1.0.0 ne peut plus rejoindre les autres : il faut la mettre à jour.
 
 ## Héberger ton propre serveur
 

@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "number": 1798534304,
+  "number": 1798538719,
   "date": "2026-12-29",
   "launcher": {
     "version": "1.1.0",
     "url": "https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-Installation.exe",
-    "sha256": "1916c33111ab540f085a78b191c198778e1fec80a4d97abd6220cb8229c142e6",
-    "size": 62586155
+    "sha256": "2bd7900080b253f2f2581a7f9642d4e6dcd6616fef22c7d955f0262b3839fd39",
+    "size": 62582428
   },
   "game": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "minecraft": "1.21.1",
     "fabric": "0.20.1",
     "description": {
@@ -81,10 +81,10 @@
     ],
     "mods": [
       {
-        "file": "tacfps-jeu-1.1.0.jar",
-        "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.1.0.jar",
-        "sha256": "184225f6ab63aa952913b73b0511a198a490b25662ad55436b9fcb86daa01b2f",
-        "size": 56481396
+        "file": "tacfps-jeu-1.1.1.jar",
+        "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.1.1.jar",
+        "sha256": "8595285847942fdacac7a17a8a935f7da87322f90ff16db191a1725ad3677a63",
+        "size": 56480758
       },
       {
         "file": "fabric-api-0.116.19+1.21.1.jar",
@@ -94,7 +94,25 @@
       }
     ]
   },
+  "server": {
+    "version": "1.1.1",
+    "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.1.1.jar",
+    "sha256": "f7b1ec145a64e321add8a75654c1f351063c7ec3eed0ff4e8283ac188ce51a73",
+    "size": 1553251
+  },
   "news": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-29",
+      "fr": [
+        "Les serveurs prennent les nouvelles versions tout seuls",
+        "Rien ne change en jeu : mêmes armes, agents et cartes"
+      ],
+      "en": [
+        "Servers now update themselves",
+        "Nothing changes in game: same weapons, agents and maps"
+      ]
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-29",
