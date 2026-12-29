@@ -1,4 +1,4 @@
-# Héberger un serveur TacFPS
+# Héberger un serveur VALOCRAFT
 
 Ce guide est pour ceux qui veulent ouvrir **leur propre serveur**. Pour seulement jouer, lis le [README](README.md).
 
@@ -6,19 +6,27 @@ Ce guide est pour ceux qui veulent ouvrir **leur propre serveur**. Pour seulemen
 
 - Un hébergeur qui accepte **Minecraft 1.21.1 avec Fabric**, **Java 21** et l'envoi de tes propres fichiers `.jar`. Aternos ne convient pas.
 - Une **console** pour écrire des commandes.
-- [`tacfps-serveur-1.0.0.jar`](tacfps-serveur-1.0.0.jar) : clique dessus, puis sur le bouton de téléchargement à droite (**Download raw file**).
+- [`tacfps-serveur-1.1.0.jar`](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.1.0.jar).
 - **Fabric API** pour Minecraft 1.21.1, sur [Modrinth](https://modrinth.com/mod/fabric-api/versions?g=1.21.1).
 
-Ne mets pas `tacfps-jeu` ni `TacFPS-Installation.exe` sur le serveur : ils sont pour les joueurs.
+Ne mets pas `tacfps-jeu` ni `VALOCRAFT-Installation.exe` sur le serveur : ils sont pour les joueurs.
 
 ## Installer
 
 1. Crée un serveur **Fabric 1.21.1**, sans le démarrer.
-2. Envoie dans le dossier `mods` : `tacfps-serveur-1.0.0.jar` et le fichier Fabric API.
+2. Envoie dans le dossier `mods` : `tacfps-serveur-1.1.0.jar` et le fichier Fabric API.
 3. Démarre. Minecraft demande d'accepter son contrat (EULA) : lis-le, accepte-le dans le panneau, puis redémarre.
-4. Attends `Arène 2 prête` dans la console. TacFPS a créé son monde et ses réglages tout seul.
+4. Attends `Arène 2 prête` dans la console. VALOCRAFT a créé son monde et ses réglages tout seul.
 
-**Le serveur a déjà un monde ?** TacFPS n'y touche pas et reste éteint. Écris `tacfps installer` dans la console, puis redémarre : il crée son propre monde à côté, et l'ancien reste dans son dossier.
+**Le serveur a déjà un monde ?** VALOCRAFT n'y touche pas et reste éteint. Écris `tacfps installer` dans la console, puis redémarre : il crée son propre monde à côté, et l'ancien reste dans son dossier.
+
+## Mettre à jour un serveur déjà installé
+
+1. Éteins le serveur avec `stop`.
+2. Dans `mods`, supprime l'ancien `tacfps-serveur-1.0.0.jar` et mets `tacfps-serveur-1.1.0.jar`.
+3. Redémarre. Les réglages et la liste des joueurs restent.
+
+Les joueurs doivent avoir la 1.1.0 eux aussi.
 
 ## Ouvrir ton serveur à tout le monde
 
@@ -32,7 +40,7 @@ Ton serveur devient public et entre dans la liste. **Personne n'a besoin de ton 
 
 Quelques secondes après, `tacfps status` dit si c'est fait, ou ce qui bloque. Le serveur s'en souvient après un redémarrage.
 
-La liste est tenue par le serveur principal de TacFPS : elle marche quand il est allumé. S'il est éteint, un joueur peut encore entrer avec ton adresse, dans **Jouer**, puis **Autre serveur**.
+La liste est en ligne en permanence. Un joueur peut aussi entrer avec ton adresse, dans **Jouer**, puis **Autre serveur**.
 
 ## Choisir qui peut entrer
 
@@ -42,7 +50,7 @@ La liste est tenue par le serveur principal de TacFPS : elle marche quand il est
 | `tacfps publier non` | Sort de la liste, mais reste ouvert à ceux qui ont l'adresse |
 | `tacfps acces prive` | Seulement les joueurs ajoutés avec `whitelist add Pseudo` |
 
-N'utilise pas `whitelist off` : TacFPS remet son propre réglage à chaque démarrage.
+N'utilise pas `whitelist off` : VALOCRAFT remet son propre réglage à chaque démarrage.
 
 ## Régler le serveur
 
@@ -71,14 +79,14 @@ Dans `config/tacfps-serveur-prive.json`. Redémarre après un changement.
 | Problème | Solution |
 | --- | --- |
 | Le serveur ne démarre pas | Vérifie Java 21, Fabric 1.21.1 et la présence de Fabric API |
-| Il parle de deux mods en conflit | Supprime l'ancien `tacfps-fabric-1.0.0.jar` |
-| `tacfps publier` est une commande inconnue | TacFPS est éteint, sans doute à cause d'un monde déjà là : `tacfps installer`, puis redémarre |
+| Il parle de deux mods en conflit | Garde un seul fichier `tacfps` dans `mods` : le plus récent |
+| `tacfps publier` est une commande inconnue | VALOCRAFT est éteint, sans doute à cause d'un monde déjà là : `tacfps installer`, puis redémarre |
 | Un joueur est refusé pour la liste blanche | `whitelist add Pseudo`, ou `tacfps publier oui` |
-| « version du mod incompatible » | Le joueur et le serveur doivent avoir une version compatible : mettez tous les deux la dernière |
+| « version du mod incompatible » | Le joueur et le serveur doivent avoir une version compatible : mettez tous les deux la dernière (1.1.0) |
 
 ## Sécurité
 
-- Laisse `online-mode=true`. Sans lui, les comptes ne sont pas vérifiés et TacFPS refuse tout le monde.
+- Laisse `online-mode=true`. Sans lui, les comptes ne sont pas vérifiés et VALOCRAFT refuse tout le monde.
 - Ne donne à personne `config/tacfps-serveur.key` : c'est l'identité de ton serveur.
 - Ne donne pas l'accès à ton panneau d'hébergement. Les joueurs n'ont besoin que de l'adresse.
 
