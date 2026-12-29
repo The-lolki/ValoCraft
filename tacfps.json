@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "number": 1798538719,
+  "number": 1798552111,
   "date": "2026-12-29",
   "launcher": {
-    "version": "1.1.0",
+    "version": "1.3.0",
     "url": "https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-Installation.exe",
-    "sha256": "2bd7900080b253f2f2581a7f9642d4e6dcd6616fef22c7d955f0262b3839fd39",
-    "size": 62582428
+    "sha256": "f9186f722a55e417b70a4d073dd19450cefb232b4c8ff8c2be16a87bab5c4f94",
+    "size": 72770238
   },
   "game": {
-    "version": "1.1.1",
+    "version": "1.3.0",
     "minecraft": "1.21.1",
     "fabric": "0.20.1",
     "description": {
@@ -81,10 +81,10 @@
     ],
     "mods": [
       {
-        "file": "tacfps-jeu-1.1.1.jar",
-        "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.1.1.jar",
-        "sha256": "8595285847942fdacac7a17a8a935f7da87322f90ff16db191a1725ad3677a63",
-        "size": 56480758
+        "file": "tacfps-jeu-1.3.0.jar",
+        "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.3.0.jar",
+        "sha256": "2e1b1870d5c7585edaa22c88adf7699faf0a102b41908dd72d28a68cba2e1654",
+        "size": 66527524
       },
       {
         "file": "fabric-api-0.116.19+1.21.1.jar",
@@ -95,12 +95,40 @@
     ]
   },
   "server": {
-    "version": "1.1.1",
-    "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.1.1.jar",
-    "sha256": "f7b1ec145a64e321add8a75654c1f351063c7ec3eed0ff4e8283ac188ce51a73",
-    "size": 1553251
+    "version": "1.3.0",
+    "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.3.0.jar",
+    "sha256": "e6906a3467ced25b782c8532a7db2d02751bd745cb947f53ff8218b309a5aaf2",
+    "size": 1589675
   },
   "news": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-29",
+      "fr": [
+        "Maîtrise des agents : niveaux, et deux récompenses à choisir sur quatre à chaque palier",
+        "Présentation de ton agent : pose et arme, et profils de touches à partager",
+        "Nouveaux noms d'armes, et 72 apparences refaites"
+      ],
+      "en": [
+        "Agent mastery: levels, and two rewards to pick out of four at each tier",
+        "Your agent's pose and weapon, and key profiles you can share",
+        "New weapon names, and 72 rebuilt skins"
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-29",
+      "fr": [
+        "Pouvoirs sans limite et fantôme : stand de tir, cartes visitées seul, parties privées",
+        "Fumées refaites, et on marche carte ouverte",
+        "Arsenal et Collection réunis, panneau Amis, filtres de Carrière"
+      ],
+      "en": [
+        "Unlimited abilities and ghost: range, maps explored alone, private games",
+        "New smokes, and you can walk with the map open",
+        "Arsenal and Collection together, Friends panel, Career filters"
+      ]
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-29",

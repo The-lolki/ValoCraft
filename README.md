@@ -1,6 +1,6 @@
 # VALOCRAFT
 
-Jeu de tir tactique dans Minecraft. Version 1.1.1, pour Windows.
+Jeu de tir tactique dans Minecraft. Version 1.3.0, pour Windows.
 
 ## Installer
 
@@ -16,11 +16,21 @@ Pour entrer sur le serveur, donne ton pseudo Minecraft à la personne qui t'a in
 
 ## Avec Modrinth ou un autre launcher
 
-Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.1.1.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.1.1.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
+Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.3.0.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.3.0.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
 
-## Quoi de neuf dans la 1.1.1
+## Quoi de neuf dans la 1.3.0
 
-- Les serveurs prennent les nouvelles versions tout seuls. Rien ne change en jeu.
+- **Maîtrise** : chaque agent gagne des niveaux quand tu joues avec lui. Tous les 5 niveaux, choisis 2 récompenses sur 4.
+- **Présentation** : choisis la pose et l'arme de ton agent, en cliquant sur ta bannière dans Arsenal.
+- **Touches** : plusieurs profils, à exporter ou importer en fichier `.txt`.
+- **Armes** : nouveaux noms et 72 apparences refaites.
+- **Entraînement** : pouvoirs sans limite et mode fantôme au stand de tir, en visitant une carte seul ou en partie privée.
+- **Fumées** refaites, et on peut marcher en les plaçant sur la carte.
+- **Menus** : Arsenal et Collection réunis, panneau Amis sur le côté, filtres dans Carrière.
+
+## Dans la 1.1.1
+
+- Les serveurs prennent les nouvelles versions tout seuls.
 
 ## Dans la 1.1.0
 
@@ -30,7 +40,7 @@ Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.1.1.ja
 - Pause et salon simplifiés, choix d'agent automatique.
 - Nouveau launcher : il prévient quand une nouvelle version sort et l'installe en un clic.
 
-La 1.1.1 et la 1.1.0 jouent ensemble. La 1.0.0 ne peut plus rejoindre les autres : il faut la mettre à jour.
+Les versions 1.1.0, 1.1.1 et 1.3.0 jouent ensemble, mais mieux vaut avoir tous la dernière. La 1.0.0 ne peut plus rejoindre les autres : il faut la mettre à jour.
 
 ## Héberger ton propre serveur
 
