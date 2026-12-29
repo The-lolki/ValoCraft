@@ -24,7 +24,7 @@ Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.1.0.ja
 - Compétences des agents refaites, avec un aperçu avant de poser.
 - Bandeau en haut de l'écran : vie, bouclier et ultime de chaque joueur.
 - Pause et salon simplifiés, choix d'agent automatique.
-- Nouveau launcher.
+- Nouveau launcher : il prévient quand une nouvelle version sort et l'installe en un clic.
 
 La 1.1.0 ne joue qu'avec la 1.1.0 : le jeu et le serveur se mettent à jour ensemble.
 

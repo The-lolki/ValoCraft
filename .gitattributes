@@ -1,0 +1,5 @@
+# Fichiers signés ou binaires : GitHub doit les rendre à l’octet près.
+tacfps.json -text
+*.sig -text
+*.jar binary
+*.exe binary
