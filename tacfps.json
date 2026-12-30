@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "number": 1798571728,
-  "date": "2026-12-29",
+  "number": 1798631609,
+  "date": "2026-12-30",
   "launcher": {
-    "version": "1.3.1",
+    "version": "1.4.0",
     "url": "https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-Installation.exe",
-    "sha256": "7c041642c94d0f01a4467100e3957d2043f1e26c475aab08169d205a7e7b6455",
-    "size": 72859485
+    "sha256": "77fa10a7bc960cb8c5d839a88b29f5944d91ed356c60194a15efd5643f0c618e",
+    "size": 72915732
   },
   "game": {
-    "version": "1.3.0",
+    "version": "1.4.0",
     "minecraft": "1.21.1",
     "fabric": "0.20.1",
     "description": {
@@ -81,10 +81,10 @@
     ],
     "mods": [
       {
-        "file": "tacfps-jeu-1.3.0.jar",
-        "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.3.0.jar",
-        "sha256": "2e1b1870d5c7585edaa22c88adf7699faf0a102b41908dd72d28a68cba2e1654",
-        "size": 66527524
+        "file": "tacfps-jeu-1.4.0.jar",
+        "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.4.0.jar",
+        "sha256": "f267085348e723a91b21b1c3dc0705263cd6256c69658ffefb4c390cdc60d1b6",
+        "size": 66573626
       },
       {
         "file": "fabric-api-0.116.19+1.21.1.jar",
@@ -95,17 +95,17 @@
     ]
   },
   "server": {
-    "version": "1.3.0",
-    "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.3.0.jar",
-    "sha256": "e6906a3467ced25b782c8532a7db2d02751bd745cb947f53ff8218b309a5aaf2",
-    "size": 1589675
+    "version": "1.4.0",
+    "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.4.0.jar",
+    "sha256": "311010f6086be7f96b8641fd5e8cf557b364d2150094aaf3e4c1f75be6be8917",
+    "size": 1604736
   },
   "linux": {
     "launcher": {
-      "version": "1.3.1",
+      "version": "1.4.0",
       "url": "https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-x86_64.AppImage",
-      "sha256": "2477fc70acafc697068cb4ac506cb9be5f4bc20800ddffff192634bc2d4e6260",
-      "size": 86153720
+      "sha256": "ac3e67eea519b538e7431a7ed885e9c784d6bd525ec663fac6b30666a65dfc54",
+      "size": 86174200
     },
     "java": {
       "url": "https://piston-meta.mojang.com/v1/packages/475a63d02155bf8b4906be25519e16af6fc66775/manifest.json",
@@ -114,6 +114,32 @@
     }
   },
   "news": [
+    {
+      "version": "1.4.0",
+      "date": "2026-12-30",
+      "fr": [
+        "Parties privées : cheats au choix, pause et commandes de manche dans le menu Échap",
+        "Les balles traversent les adversaires, et un ennemi révélé se voit en rouge à travers les murs",
+        "Page Report dans les paramètres du jeu : signale un bug ou propose une idée"
+      ],
+      "en": [
+        "Private games: cheats to pick from, pause and round commands in the Esc menu",
+        "Bullets go through enemies, and a revealed enemy shows in red through walls",
+        "Report page in the game settings: report a bug or suggest an idea"
+      ]
+    },
+    {
+      "version": "1.3.2",
+      "date": "2026-12-29",
+      "fr": [
+        "Amis et parties ouvertes : le jeu ne dit plus « Serveur éteint » quand le serveur est allumé",
+        "Si le serveur change d'adresse, le jeu le retrouve tout seul"
+      ],
+      "en": [
+        "Friends and open games: the game no longer says \"Server offline\" when the server is running",
+        "If the server changes address, the game finds it again by itself"
+      ]
+    },
     {
       "version": "1.3.1",
       "date": "2026-12-29",

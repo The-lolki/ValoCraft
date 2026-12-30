@@ -1,6 +1,6 @@
 # VALOCRAFT
 
-Jeu de tir tactique dans Minecraft. Jeu 1.3.0, launcher 1.3.1, pour Windows, et pour Linux en version d’essai.
+Jeu de tir tactique dans Minecraft. Version 1.4.0, pour Windows, et pour Linux en version d’essai.
 
 Tous les fichiers sont aussi dans les **[Releases](https://github.com/The-lolki/ValoCraft/releases/latest)**.
 
@@ -42,14 +42,27 @@ Si `curl` manque : `sudo apt install curl` (Ubuntu, Mint, Debian, Pop!_OS) ou `s
 
 ## Avec Modrinth ou un autre launcher
 
-Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.3.0.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.3.0.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
+Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.4.0.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.4.0.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
 
-## Quoi de neuf dans le launcher 1.3.1
+## Quoi de neuf dans la 1.4.0
+
+- **Cheats en partie privée** : la personne qui crée la partie coche **Activer les cheats**, puis choisit dans le menu Échap : fantôme, argent, munitions ou pouvoirs sans limite, changement d'agent.
+- **Pause** et commandes de manche, dans le même menu. La pause arrête aussi le Noyau.
+- **Ennemi révélé** : sa silhouette entière se voit en rouge à travers les murs.
+- **Tirs** : une balle peut toucher plusieurs adversaires alignés, avec un peu moins de force à chaque fois.
+- **Aveuglement** : les fumées au loin ne se voient plus. La vue à la troisième personne est retirée.
+- **Report** : dans les paramètres du jeu, signale un bug ou propose une idée. Ton pseudo et la version partent avec ; les infos de ton PC seulement si la case reste cochée.
+
+## Dans la 1.3.2
+
+- Le jeu ne dit plus « Serveur éteint » pour les amis et les parties ouvertes quand le serveur est allumé.
+- Si le serveur change d'adresse, le jeu le retrouve tout seul.
+
+## Dans le launcher 1.3.1
 
 - Le jeu se lance directement depuis VALOCRAFT : plus besoin d'ouvrir le launcher de Minecraft. C'est [Prism Launcher](https://prismlauncher.org), un projet libre et indépendant de VALOCRAFT, qui connecte le compte et démarre Minecraft en arrière-plan.
-- Le jeu lui-même ne change pas : il reste en 1.3.0.
 
-## Quoi de neuf dans la 1.3.0
+## Dans la 1.3.0
 
 - **Maîtrise** : chaque agent gagne des niveaux quand tu joues avec lui. Tous les 5 niveaux, choisis 2 récompenses sur 4.
 - **Présentation** : choisis la pose et l'arme de ton agent, en cliquant sur ta bannière dans Arsenal.
@@ -71,7 +84,7 @@ Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.3.0.ja
 - Pause et salon simplifiés, choix d'agent automatique.
 - Nouveau launcher : il prévient quand une nouvelle version sort et l'installe en un clic.
 
-Les versions 1.1.0, 1.1.1 et 1.3.0 jouent ensemble, mais mieux vaut avoir tous la dernière. La 1.0.0 ne peut plus rejoindre les autres : il faut la mettre à jour.
+Les versions 1.1.0 à 1.4.0 jouent ensemble, mais mieux vaut avoir tous la dernière. La 1.0.0 ne peut plus rejoindre les autres : il faut la mettre à jour.
 
 ## Héberger ton propre serveur
 

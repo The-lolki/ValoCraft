@@ -6,7 +6,7 @@ Ce guide est pour ceux qui veulent ouvrir **leur propre serveur**. Pour seulemen
 
 - Un hébergeur qui accepte **Minecraft 1.21.1 avec Fabric**, **Java 21** et l'envoi de tes propres fichiers `.jar`. Aternos ne convient pas.
 - Une **console** pour écrire des commandes.
-- [`tacfps-serveur-1.3.0.jar`](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.3.0.jar).
+- [`tacfps-serveur-1.4.0.jar`](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.4.0.jar).
 - **Fabric API** 0.116.19 ou plus récent, pour Minecraft 1.21.1, sur [Modrinth](https://modrinth.com/mod/fabric-api/versions?g=1.21.1).
 
 Ne mets pas `tacfps-jeu` ni `VALOCRAFT-Installation.exe` sur le serveur : ils sont pour les joueurs.
@@ -14,7 +14,7 @@ Ne mets pas `tacfps-jeu` ni `VALOCRAFT-Installation.exe` sur le serveur : ils so
 ## Installer
 
 1. Crée un serveur **Fabric 1.21.1**, sans le démarrer.
-2. Envoie dans le dossier `mods` : `tacfps-serveur-1.3.0.jar` et le fichier Fabric API.
+2. Envoie dans le dossier `mods` : `tacfps-serveur-1.4.0.jar` et le fichier Fabric API.
 3. Démarre. Minecraft demande d'accepter son contrat (EULA) : lis-le, accepte-le dans le panneau, puis redémarre.
 4. Attends `Arène 2 prête` dans la console. VALOCRAFT a créé son monde et ses réglages tout seul.
 
@@ -23,7 +23,7 @@ Ne mets pas `tacfps-jeu` ni `VALOCRAFT-Installation.exe` sur le serveur : ils so
 ## Mettre à jour un serveur déjà installé
 
 1. Éteins le serveur avec `stop`.
-2. Dans `mods`, supprime l'ancien `tacfps-serveur-….jar` et mets `tacfps-serveur-1.3.0.jar`.
+2. Dans `mods`, supprime l'ancien `tacfps-serveur-….jar` et mets `tacfps-serveur-1.4.0.jar`.
 3. Redémarre. Les réglages et la liste des joueurs restent.
 
 Les joueurs doivent avoir la 1.1.0 ou une version plus récente.
