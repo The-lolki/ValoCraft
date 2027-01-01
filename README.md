@@ -1,6 +1,6 @@
 # VALOCRAFT
 
-Jeu de tir tactique dans Minecraft. Version 1.4.0, pour Windows, et pour Linux en version d’essai.
+Jeu de tir tactique dans Minecraft. Version 1.5.0, pour Windows, et pour Linux en version d’essai.
 
 Tous les fichiers sont aussi dans les **[Releases](https://github.com/The-lolki/ValoCraft/releases/latest)**.
 
@@ -42,9 +42,19 @@ Si `curl` manque : `sudo apt install curl` (Ubuntu, Mint, Debian, Pop!_OS) ou `s
 
 ## Avec Modrinth ou un autre launcher
 
-Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.4.0.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.4.0.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
+Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.5.0.jar](https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.5.0.jar)** dans `mods` et enlève l'ancien `tacfps-jeu`.
 
-## Quoi de neuf dans la 1.4.0
+## Quoi de neuf dans la 1.5.0
+
+- **Dix nouvelles apparences d'armes**, avec leurs gestes, leurs sons et leurs effets d'élimination :
+  - Nymphéa : ROGUE, INFERNO, CYPHER, DEADEYE
+  - Ressac : ROGUE, ECLIPSE, DEADEYE
+  - Nadir : SENTINEL
+  - Moisson : VIPER, ECLIPSE
+- **Sept anciennes collections** d'apparences sont retirées.
+- **Mets ton jeu à jour** : un serveur en 1.5.0 n'accepte pas les jeux plus anciens. Un jeu en 1.5.0 peut aller sur un serveur en 1.4.0, mais sans les nouvelles apparences.
+
+## Dans la 1.4.0
 
 - **Cheats en partie privée** : la personne qui crée la partie coche **Activer les cheats**, puis choisit dans le menu Échap : fantôme, argent, munitions ou pouvoirs sans limite, changement d'agent.
 - **Pause** et commandes de manche, dans le même menu. La pause arrête aussi le Noyau.
@@ -84,7 +94,7 @@ Dans une instance **Fabric 1.21.1** avec Fabric API, mets **[tacfps-jeu-1.4.0.ja
 - Pause et salon simplifiés, choix d'agent automatique.
 - Nouveau launcher : il prévient quand une nouvelle version sort et l'installe en un clic.
 
-Les versions 1.1.0 à 1.4.0 jouent ensemble, mais mieux vaut avoir tous la dernière. La 1.0.0 ne peut plus rejoindre les autres : il faut la mettre à jour.
+Mieux vaut avoir tous la dernière version : le jeu et le serveur vont ensemble.
 
 ## Héberger ton propre serveur
 

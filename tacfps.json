@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "number": 1798631609,
-  "date": "2026-12-30",
+  "number": 1798806888,
+  "date": "2027-01-01",
   "launcher": {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "url": "https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-Installation.exe",
-    "sha256": "77fa10a7bc960cb8c5d839a88b29f5944d91ed356c60194a15efd5643f0c618e",
-    "size": 72915732
+    "sha256": "dc9eaae77bfcf1da6fd8f9b4f7927ef494a3b19410e122d311c0aa2b305f0958",
+    "size": 54889514
   },
   "game": {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "minecraft": "1.21.1",
     "fabric": "0.20.1",
     "description": {
@@ -81,10 +81,10 @@
     ],
     "mods": [
       {
-        "file": "tacfps-jeu-1.4.0.jar",
-        "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.4.0.jar",
-        "sha256": "f267085348e723a91b21b1c3dc0705263cd6256c69658ffefb4c390cdc60d1b6",
-        "size": 66573626
+        "file": "tacfps-jeu-1.5.0.jar",
+        "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-jeu-1.5.0.jar",
+        "sha256": "d72f0e707c1c5204a9c6d7735b79a2b12583a5876cee91806e682131ef514c7f",
+        "size": 48622173
       },
       {
         "file": "fabric-api-0.116.19+1.21.1.jar",
@@ -95,16 +95,16 @@
     ]
   },
   "server": {
-    "version": "1.4.0",
-    "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.4.0.jar",
-    "sha256": "311010f6086be7f96b8641fd5e8cf557b364d2150094aaf3e4c1f75be6be8917",
-    "size": 1604736
+    "version": "1.5.0",
+    "url": "https://github.com/The-lolki/ValoCraft/raw/main/tacfps-serveur-1.5.0.jar",
+    "sha256": "8d471887e82c9660072441d1951030b04d70799cdd1c279e592a64125906b7d3",
+    "size": 1603408
   },
   "linux": {
     "launcher": {
-      "version": "1.4.0",
+      "version": "1.5.0",
       "url": "https://github.com/The-lolki/ValoCraft/raw/main/VALOCRAFT-x86_64.AppImage",
-      "sha256": "ac3e67eea519b538e7431a7ed885e9c784d6bd525ec663fac6b30666a65dfc54",
+      "sha256": "521ec0a0d4c42c497b82388d09192ec5b31ea307f96cf242057e39d7d283608f",
       "size": 86174200
     },
     "java": {
@@ -114,6 +114,20 @@
     }
   },
   "news": [
+    {
+      "version": "1.5.0",
+      "date": "2027-01-01",
+      "fr": [
+        "Dix nouvelles apparences d'armes : collections Nymphéa, Ressac, Nadir et Moisson",
+        "Chacune a ses gestes, ses sons et ses effets d'élimination",
+        "Sept anciennes collections d'apparences retirées"
+      ],
+      "en": [
+        "Ten new weapon skins: Nymphéa, Ressac, Nadir and Moisson collections",
+        "Each has its own animations, sounds and elimination effects",
+        "Seven old skin collections removed"
+      ]
+    },
     {
       "version": "1.4.0",
       "date": "2026-12-30",
